@@ -1,0 +1,1 @@
+export type Song = { id:string; title:string; artist:string; album?:string; year?:string; artwork?:string; duration?:number|null; previewUrl?:string|null; spotifyUrl?:string; youtubeUrl?:string; language?:string; source:'mock'|'live' };
